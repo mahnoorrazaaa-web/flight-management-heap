@@ -3,7 +3,7 @@
 ## Project Overview
 This project is the second phase of a Flight Management System developed in C++. It uses a **Max-Heap data structure** to manage flights according to their departure priority.
 
-The system assigns priority scores to flights based on their status and delay time. Emergency flights receive the highest priority, followed by delayed flights and scheduled flights.
+The system assigns priority scores to flights based on their status and delay time. Emergency flights receive the highest priority, followed by delayed flights and scheduled flights
 
 ## Features
 
